@@ -1,0 +1,38 @@
+INDIAN STOCK MARKET TREND ANALYSIS
+Period : 2022-01-01 to 2023-12-31
+Author : Aadya Agarwal
+========================================
+
+TOP 3 PERFORMING SECTORS
+────────────────────────────────────────
+  1. Auto                  Avg Annual Return: nan%
+  2. Banking               Avg Annual Return: nan%
+  3. Energy                Avg Annual Return: nan%
+
+INDIVIDUAL STOCK PERFORMANCE
+────────────────────────────────────────
+       Ticker  Sector  Annual Return %  Volatility %  Sharpe Ratio
+  HDFCBANK.NS Banking              NaN           NaN             0
+HINDUNILVR.NS    FMCG              NaN           NaN             0
+ ICICIBANK.NS Banking              NaN           NaN             0
+      INFY.NS      IT              NaN           NaN             0
+       ITC.NS    FMCG              NaN           NaN             0
+  RELIANCE.NS  Energy              NaN           NaN             0
+ SUNPHARMA.NS  Pharma              NaN           NaN             0
+TATAMOTORS.NS    Auto              NaN           NaN             0
+       TCS.NS      IT              NaN           NaN             0
+     WIPRO.NS      IT              NaN           NaN             0
+
+KEY INSIGHTS
+────────────────────────────────────────
+• Best-performing sector : Auto (nan% avg return)
+• Highest Sharpe Ratio   : HDFCBANK (0)
+• Most volatile stock    : HDFCBANK
+• Stocks beating 18% return: 0 of 10
+
+METHODOLOGY
+────────────────────────────────────────
+- Annual return  = compounded daily mean return × 252 trading days
+- Volatility     = annualised standard deviation of daily returns
+- Sharpe Ratio   = annual return / annual volatility (risk-free rate = 0 for simplicity)
+- Moving averages: 50-day (short trend) and 200-day (long trend)
